@@ -1,7 +1,7 @@
 FROM python:3.15-bookworm AS builder
 
 # renovate: datasource=pypi depName=poetry
-ENV POETRY_VERSION=2.5.2
+ENV POETRY_VERSION=2.5.3
 
 RUN pip install --upgrade pip && pip install poetry==$POETRY_VERSION
 
